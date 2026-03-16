@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shop — VOLT</title>
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,400&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+<div class="noise"></div>
+
+<!-- ─── NAVBAR ──────────────────────────────────────────────────────────────── -->
+<nav class="navbar" id="navbar">
+  <div class="nav-inner">
+    <a href="../index.html" class="logo">VOLT<span class="logo-dot">.</span></a>
+    <ul class="nav-links">
+      <li><a href="../index.html">Home</a></li>
+      <li><a href="shop.html" class="active">Shop</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="icon-btn cart-toggle" title="Cart">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+        <span class="cart-badge" id="cartBadge">0</span>
+      </button>
+      <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu">
+  <ul>
+    <li><a href="../index.html">Home</a></li>
+    <li><a href="shop.html">Shop</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+</div>
+
+<!-- ─── PAGE TOP ─────────────────────────────────────────────────────────────── -->
+<div class="page-top">
+  <h1 class="reveal">All Products</h1>
+  <p class="reveal delay-1">Browse our full catalog — 24 premium products across 7 categories.</p>
+</div>
+
+<!-- ─── SHOP LAYOUT ───────────────────────────────────────────────────────────── -->
+<div class="shop-layout">
+
+  <!-- SIDEBAR FILTERS -->
+  <aside class="shop-sidebar">
+    <div class="filter-box">
+      <div class="filter-section-title">
+        Categories
+        <span class="filter-clear-btn" id="clearFilters">Clear All</span>
+      </div>
+      <div class="filter-opt"><input type="checkbox" class="cat-checkbox" id="f-laptops"   value="laptops">   <label for="f-laptops">💻 Laptops</label></div>
+      <div class="filter-opt"><input type="checkbox" class="cat-checkbox" id="f-phones"    value="phones">    <label for="f-phones">📱 Smartphones</label></div>
+      <div class="filter-opt"><input type="checkbox" class="cat-checkbox" id="f-audio"     value="audio">     <label for="f-audio">🎧 Audio</label></div>
+      <div class="filter-opt"><input type="checkbox" class="cat-checkbox" id="f-wearables" value="wearables"> <label for="f-wearables">⌚ Wearables</label></div>
+      <div class="filter-opt"><input type="checkbox" class="cat-checkbox" id="f-gaming"    value="gaming">    <label for="f-gaming">🎮 Gaming</label></div>
+      <div class="filter-opt"><input type="checkbox" class="cat-checkbox" id="f-cameras"   value="cameras">   <label for="f-cameras">📷 Cameras</label></div>
+      <div class="filter-opt"><input type="checkbox" class="cat-checkbox" id="f-tablets"   value="tablets">   <label for="f-tablets">📲 Tablets</label></div>
+    </div>
+
+    <div class="filter-box" style="margin-top:1rem">
+      <div class="filter-section-title">Price Range</div>
+      <div class="price-row">
+        <input type="number" id="minPrice" placeholder="Min $" min="0" />
+        <span>—</span>
+        <input type="number" id="maxPrice" placeholder="Max $" min="0" />
+      </div>
+    </div>
+
+    <div class="filter-box" style="margin-top:1rem">
+      <div class="filter-section-title">Min Rating</div>
+      <div class="filter-opt"><input type="radio" name="rating" class="rating-radio" id="r-any" value="0" checked><label for="r-any">All Ratings</label></div>
+      <div class="filter-opt"><input type="radio" name="rating" class="rating-radio" id="r-45" value="4.5"><label for="r-45">★ 4.5 and up</label></div>
+      <div class="filter-opt"><input type="radio" name="rating" class="rating-radio" id="r-4"  value="4"><label for="r-4">★ 4.0 and up</label></div>
+      <div class="filter-opt"><input type="radio" name="rating" class="rating-radio" id="r-3"  value="3"><label for="r-3">★ 3.0 and up</label></div>
+    </div>
+  </aside>
+
+  <!-- MAIN GRID -->
+  <div class="shop-main">
+    <div class="shop-bar">
+      <span class="shop-count" id="productCount">24 products</span>
+      <select class="sort-select" id="sortSelect">
+        <option value="default">Sort: Default</option>
+        <option value="price-asc">Price: Low to High</option>
+        <option value="price-desc">Price: High to Low</option>
+        <option value="rating">Best Rated</option>
+        <option value="popular">Most Popular</option>
+        <option value="newest">Newest First</option>
+      </select>
+    </div>
+    <div class="products-grid" id="shopGrid"></div>
+  </div>
+
+</div>
+
+<!-- ─── FOOTER ─────────────────────────────────────────────────────────────────── -->
+<footer class="footer">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <a href="../index.html" class="logo">VOLT<span class="logo-dot">.</span></a>
+      <p>Premium tech for the next generation. Built for performance, designed for real people.</p>
+      <div class="social-row">
+        <a href="#" title="Twitter">𝕏</a>
+        <a href="#" title="Instagram">◎</a>
+        <a href="#" title="YouTube">▶</a>
+      </div>
+    </div>
+    <div class="footer-col"><h4>Shop</h4><ul>
+      <li><a href="shop.html?cat=laptops">Laptops</a></li>
+      <li><a href="shop.html?cat=phones">Smartphones</a></li>
+      <li><a href="shop.html?cat=audio">Audio</a></li>
+      <li><a href="shop.html?cat=gaming">Gaming</a></li>
+    </ul></div>
+    <div class="footer-col"><h4>Company</h4><ul>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="#">Careers</a></li>
+    </ul></div>
+    <div class="footer-col"><h4>Support</h4><ul>
+      <li><a href="#">FAQ</a></li>
+      <li><a href="#">Shipping</a></li>
+      <li><a href="#">Returns</a></li>
+    </ul></div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2025 VOLT Tech Store. All rights reserved.</p>
+    <div class="footer-bottom-links"><a href="#">Privacy</a><a href="#">Terms</a></div>
+  </div>
+</footer>
+
+<!-- ─── CART DRAWER ────────────────────────────────────────────────────────────── -->
+<div class="cart-overlay" id="cartOverlay"></div>
+<aside class="cart-drawer" id="cartDrawer">
+  <div class="cart-header">
+    <h3>Your Cart (<span id="cartCount">0</span>)</h3>
+    <button class="cart-close cart-toggle">✕</button>
+  </div>
+  <div class="cart-items" id="cartItems"></div>
+  <div class="cart-footer" id="cartFooter" style="display:none">
+    <div class="cart-total-row">
+      <span>Subtotal</span>
+      <span id="cartTotal">$0.00</span>
+    </div>
+    <button class="btn-primary full-width" onclick="checkout()">Checkout →</button>
+    <button class="btn-ghost full-width cart-toggle">Continue Shopping</button>
+  </div>
+</aside>
+
+<div class="toast" id="toast"></div>
+
+<script src="../js/data.js"></script>
+<script src="../js/cart.js"></script>
+<script src="../js/shop.js"></script>
+</body>
+</html>

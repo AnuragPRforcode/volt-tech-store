@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VOLT — Premium Tech Store</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,400&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+<div class="noise"></div>
+
+<!-- ─── NAVBAR ──────────────────────────────────────────────────────────────── -->
+<nav class="navbar" id="navbar">
+  <div class="nav-inner">
+    <a href="index.html" class="logo">VOLT<span class="logo-dot">.</span></a>
+    <ul class="nav-links">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="pages/shop.html">Shop</a></li>
+      <li><a href="pages/about.html">About</a></li>
+      <li><a href="pages/contact.html">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="icon-btn search-toggle" title="Search">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+      </button>
+      <button class="icon-btn cart-toggle" title="Cart">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+        <span class="cart-badge" id="cartBadge">0</span>
+      </button>
+      <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+  <div class="search-bar" id="searchBar">
+    <input type="text" id="searchInput" placeholder="Search products, brands, categories…" autocomplete="off" />
+    <button class="search-close search-toggle">✕</button>
+    <div class="search-results" id="searchResults"></div>
+  </div>
+</nav>
+
+<!-- ─── MOBILE MENU ──────────────────────────────────────────────────────────── -->
+<div class="mobile-menu" id="mobileMenu">
+  <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="pages/shop.html">Shop</a></li>
+    <li><a href="pages/about.html">About</a></li>
+    <li><a href="pages/contact.html">Contact</a></li>
+  </ul>
+</div>
+
+<!-- ─── HERO ─────────────────────────────────────────────────────────────────── -->
+<section class="hero">
+  <div class="hero-grid-bg"></div>
+
+  <div class="hero-content">
+    <div class="hero-eyebrow reveal">
+      <span class="eyebrow-dot"></span>
+      New Arrivals — 2025 Collection
+    </div>
+    <h1 class="hero-title reveal delay-1">
+      The Future<br/><span class="accent">Starts Here.</span>
+    </h1>
+    <p class="hero-sub reveal delay-2">
+      Handpicked premium tech. Unreal performance. Free worldwide shipping.
+    </p>
+    <div class="hero-ctas reveal delay-3">
+      <a href="pages/shop.html" class="btn-primary">Shop Now →</a>
+      <a href="pages/about.html" class="btn-ghost">Our Story</a>
+    </div>
+  </div>
+
+  <div class="hero-visual reveal delay-2">
+    <div class="hero-glow"></div>
+    <div class="hero-phone">
+      <div class="phone-notch"></div>
+      <div class="phone-screen">
+        <div class="phone-bar"></div>
+        <div class="phone-bar w60"></div>
+        <div class="phone-card-preview">
+          <div class="phone-emoji">📱</div>
+          <div class="phone-bar w40"></div>
+          <div class="phone-price-bar"></div>
+          <div class="phone-btn-bar"></div>
+        </div>
+        <div class="phone-bar" style="margin-top:6px"></div>
+        <div class="phone-bar w60"></div>
+      </div>
+    </div>
+    <div class="float-badge fb1 fb-green"><span class="fb-icon">⚡</span> Ultra Fast</div>
+    <div class="float-badge fb2 fb-amber"><span class="fb-icon">🛡️</span> 2yr Warranty</div>
+    <div class="float-badge fb3"><span class="fb-icon">🚀</span> Free Shipping</div>
+  </div>
+</section>
+
+<!-- ─── MARQUEE ───────────────────────────────────────────────────────────────── -->
+<div class="marquee-wrap">
+  <div class="marquee-track">
+    <span>Laptops</span><span class="sep">·</span>
+    <span>Smartphones</span><span class="sep">·</span>
+    <span>Audio</span><span class="sep">·</span>
+    <span>Wearables</span><span class="sep">·</span>
+    <span>Gaming</span><span class="sep">·</span>
+    <span>Cameras</span><span class="sep">·</span>
+    <span>Tablets</span><span class="sep">·</span>
+    <span>Accessories</span><span class="sep">·</span>
+    <span>Laptops</span><span class="sep">·</span>
+    <span>Smartphones</span><span class="sep">·</span>
+    <span>Audio</span><span class="sep">·</span>
+    <span>Wearables</span><span class="sep">·</span>
+    <span>Gaming</span><span class="sep">·</span>
+    <span>Cameras</span><span class="sep">·</span>
+    <span>Tablets</span><span class="sep">·</span>
+    <span>Accessories</span><span class="sep">·</span>
+  </div>
+</div>
+
+<!-- ─── CATEGORIES ────────────────────────────────────────────────────────────── -->
+<section class="section">
+  <div class="section-header">
+    <span class="section-label">Browse By</span>
+    <h2>Shop by Category</h2>
+    <a href="pages/shop.html" class="see-all">View All →</a>
+  </div>
+  <div class="categories-grid">
+    <a href="pages/shop.html?cat=laptops"   class="cat-card reveal"         style="--clr:#00e5ff"><div class="cat-icon">💻</div><div class="cat-info"><h3>Laptops</h3><p>4 Products</p></div><div class="cat-arrow">→</div></a>
+    <a href="pages/shop.html?cat=phones"    class="cat-card reveal delay-1"  style="--clr:#ff3d68"><div class="cat-icon">📱</div><div class="cat-info"><h3>Smartphones</h3><p>4 Products</p></div><div class="cat-arrow">→</div></a>
+    <a href="pages/shop.html?cat=audio"     class="cat-card reveal delay-2"  style="--clr:#9b5de5"><div class="cat-icon">🎧</div><div class="cat-info"><h3>Audio</h3><p>4 Products</p></div><div class="cat-arrow">→</div></a>
+    <a href="pages/shop.html?cat=wearables" class="cat-card reveal delay-3"  style="--clr:#00d68a"><div class="cat-icon">⌚</div><div class="cat-info"><h3>Wearables</h3><p>3 Products</p></div><div class="cat-arrow">→</div></a>
+    <a href="pages/shop.html?cat=gaming"    class="cat-card reveal delay-1"  style="--clr:#ffb020"><div class="cat-icon">🎮</div><div class="cat-info"><h3>Gaming</h3><p>4 Products</p></div><div class="cat-arrow">→</div></a>
+    <a href="pages/shop.html?cat=cameras"   class="cat-card reveal delay-2"  style="--clr:#ff3d68"><div class="cat-icon">📷</div><div class="cat-info"><h3>Cameras</h3><p>3 Products</p></div><div class="cat-arrow">→</div></a>
+    <a href="pages/shop.html?cat=tablets"   class="cat-card reveal delay-3"  style="--clr:#00e5ff"><div class="cat-icon">📲</div><div class="cat-info"><h3>Tablets</h3><p>2 Products</p></div><div class="cat-arrow">→</div></a>
+  </div>
+</section>
+
+<!-- ─── FEATURED ──────────────────────────────────────────────────────────────── -->
+<section class="section" style="padding-top:0">
+  <div class="section-header">
+    <span class="section-label">Hand Picked</span>
+    <h2>Featured Products</h2>
+    <a href="pages/shop.html" class="see-all">View All →</a>
+  </div>
+  <div class="products-grid" id="featuredGrid"></div>
+</section>
+
+<!-- ─── PROMO BANNER ──────────────────────────────────────────────────────────── -->
+<div class="promo-banner">
+  <div class="promo-inner">
+    <div class="promo-text reveal">
+      <p class="promo-label">Limited Time Deal</p>
+      <h2>Up to <span class="accent">40% off</span><br/>on Gaming Gear</h2>
+      <a href="pages/shop.html?cat=gaming" class="btn-primary" style="margin-top:1.5rem">Grab the Deal →</a>
+    </div>
+    <div class="promo-visual reveal delay-2">
+      <div class="promo-emoji">🎮</div>
+      <div class="promo-ring r1"></div>
+      <div class="promo-ring r2"></div>
+      <div class="promo-ring r3"></div>
+    </div>
+  </div>
+</div>
+
+<!-- ─── BESTSELLERS ───────────────────────────────────────────────────────────── -->
+<section class="section">
+  <div class="section-header">
+    <span class="section-label">Top Sellers</span>
+    <h2>Bestsellers</h2>
+    <a href="pages/shop.html" class="see-all">View All →</a>
+  </div>
+  <div class="products-grid" id="bestsellerGrid"></div>
+</section>
+
+<!-- ─── STATS ─────────────────────────────────────────────────────────────────── -->
+<div class="stats-band">
+  <div class="stats-inner reveal">
+    <div class="stat-item">
+      <span class="stat-num" data-target="50000">0</span><span class="stat-suf">+</span>
+      <p class="stat-label">Happy Customers</p>
+    </div>
+    <div class="stat-divider"></div>
+    <div class="stat-item">
+      <span class="stat-num" data-target="200">0</span><span class="stat-suf">+</span>
+      <p class="stat-label">Products</p>
+    </div>
+    <div class="stat-divider"></div>
+    <div class="stat-item">
+      <span class="stat-num" data-target="24">0</span><span class="stat-suf"></span>
+      <p class="stat-label">Countries Shipped</p>
+    </div>
+    <div class="stat-divider"></div>
+    <div class="stat-item">
+      <span class="stat-num" data-target="4.9">0</span><span class="stat-suf">★</span>
+      <p class="stat-label">Average Rating</p>
+    </div>
+  </div>
+</div>
+
+<!-- ─── TESTIMONIALS ──────────────────────────────────────────────────────────── -->
+<section class="section">
+  <div class="section-header">
+    <span class="section-label">Reviews</span>
+    <h2>What People Say</h2>
+  </div>
+  <div class="testi-grid">
+    <div class="testi-card reveal">
+      <div class="testi-stars">★★★★★</div>
+      <p class="testi-text">"Absolutely blown away by the quality. My new laptop from VOLT is the best purchase I've made all year. Arrived in 2 days, perfectly packed."</p>
+      <div class="testi-author"><div class="testi-av">JR</div><div><strong>James R.</strong><span>Verified Buyer · Laptops</span></div></div>
+    </div>
+    <div class="testi-card reveal delay-1">
+      <div class="testi-stars">★★★★★</div>
+      <p class="testi-text">"The headphones are absolutely incredible. ANC is class-leading and the 40hr battery is real. VOLT is my go-to for all things tech."</p>
+      <div class="testi-author"><div class="testi-av">SK</div><div><strong>Sara K.</strong><span>Verified Buyer · Audio</span></div></div>
+    </div>
+    <div class="testi-card reveal delay-2">
+      <div class="testi-stars">★★★★★</div>
+      <p class="testi-text">"Customer support was amazing — helped me choose the right phone for my needs. Couldn't be happier. Will 100% be back for my next upgrade."</p>
+      <div class="testi-author"><div class="testi-av">ML</div><div><strong>Marcus L.</strong><span>Verified Buyer · Phones</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── NEWSLETTER ─────────────────────────────────────────────────────────────── -->
+<div class="newsletter-band">
+  <div class="newsletter-inner reveal">
+    <h2>Stay in the Loop</h2>
+    <p>Get early access to drops, exclusive deals, and tech news.</p>
+    <form class="newsletter-form" id="newsletterForm">
+      <input type="email" placeholder="your@email.com" required />
+      <button type="submit" class="btn-primary">Subscribe</button>
+    </form>
+    <p class="newsletter-note">No spam. Unsubscribe anytime. We respect your privacy.</p>
+  </div>
+</div>
+
+<!-- ─── FOOTER ─────────────────────────────────────────────────────────────────── -->
+<footer class="footer">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <a href="index.html" class="logo">VOLT<span class="logo-dot">.</span></a>
+      <p>Premium tech for the next generation. Built for performance, designed for real people.</p>
+      <div class="social-row">
+        <a href="#" title="Twitter">𝕏</a>
+        <a href="#" title="Instagram">◎</a>
+        <a href="#" title="YouTube">▶</a>
+        <a href="#" title="Discord">⬡</a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Shop</h4>
+      <ul>
+        <li><a href="pages/shop.html?cat=laptops">Laptops</a></li>
+        <li><a href="pages/shop.html?cat=phones">Smartphones</a></li>
+        <li><a href="pages/shop.html?cat=audio">Audio</a></li>
+        <li><a href="pages/shop.html?cat=gaming">Gaming</a></li>
+        <li><a href="pages/shop.html?cat=wearables">Wearables</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Company</h4>
+      <ul>
+        <li><a href="pages/about.html">About Us</a></li>
+        <li><a href="pages/contact.html">Contact</a></li>
+        <li><a href="#">Careers</a></li>
+        <li><a href="#">Press Kit</a></li>
+        <li><a href="#">Blog</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Support</h4>
+      <ul>
+        <li><a href="#">FAQ</a></li>
+        <li><a href="#">Shipping Policy</a></li>
+        <li><a href="#">Returns</a></li>
+        <li><a href="#">Track Order</a></li>
+        <li><a href="#">Warranty</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2025 VOLT Tech Store. All rights reserved.</p>
+    <div class="footer-bottom-links">
+      <a href="#">Privacy Policy</a>
+      <a href="#">Terms of Service</a>
+      <a href="#">Cookie Policy</a>
+    </div>
+  </div>
+</footer>
+
+<!-- ─── CART DRAWER ────────────────────────────────────────────────────────────── -->
+<div class="cart-overlay" id="cartOverlay"></div>
+<aside class="cart-drawer" id="cartDrawer">
+  <div class="cart-header">
+    <h3>Your Cart (<span id="cartCount">0</span>)</h3>
+    <button class="cart-close cart-toggle">✕</button>
+  </div>
+  <div class="cart-items" id="cartItems"></div>
+  <div class="cart-footer" id="cartFooter" style="display:none">
+    <div class="cart-total-row">
+      <span>Subtotal</span>
+      <span id="cartTotal">$0.00</span>
+    </div>
+    <button class="btn-primary full-width" onclick="checkout()">Checkout →</button>
+    <button class="btn-ghost full-width cart-toggle">Continue Shopping</button>
+  </div>
+</aside>
+
+<!-- ─── TOAST ──────────────────────────────────────────────────────────────────── -->
+<div class="toast" id="toast"></div>
+
+<script src="js/data.js"></script>
+<script src="js/cart.js"></script>
+<script src="js/main.js"></script>
+
+</body>
+</html>
